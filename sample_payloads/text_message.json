@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "966501234567",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "أحمد محمد"
+                },
+                "wa_id": "966501234567"
+              }
+            ],
+            "messages": [
+              {
+                "from": "966501234567",
+                "id": "wamid.HBgLMTY0NjcwNDM1OTAVAgASGBQzQTdBNjg4RjE3RjYyMUE2RTcwNAA=",
+                "timestamp": "1702834567",
+                "text": {
+                  "body": "مرحبا"
+                },
+                "type": "text"
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}
