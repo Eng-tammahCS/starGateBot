@@ -243,7 +243,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For support and questions:
 - Create an issue in the repository
-- Email: support@techservices.com
+- Email: eng.tammah@gmail.com
 - Documentation: [WhatsApp Cloud API Docs](https://developers.facebook.com/docs/whatsapp/cloud-api/)
 
 ---
